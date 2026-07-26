@@ -1,0 +1,2 @@
+:HL["/09-invoice-generator-payment-tracker/_next/static/chunks/1qfay2hcoo6j3.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"1PPZAZamkGfJEx3YHQi3B"}

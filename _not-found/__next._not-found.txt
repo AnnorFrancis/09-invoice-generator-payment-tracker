@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[39756,["/09-invoice-generator-payment-tracker/_next/static/chunks/2_i8bs27hlheu.js","/09-invoice-generator-payment-tracker/_next/static/chunks/1l61est6toia4.js","/09-invoice-generator-payment-tracker/_next/static/chunks/1-8s9_t85wwr4.js"],"default"]
+3:I[37457,["/09-invoice-generator-payment-tracker/_next/static/chunks/2_i8bs27hlheu.js","/09-invoice-generator-payment-tracker/_next/static/chunks/1l61est6toia4.js","/09-invoice-generator-payment-tracker/_next/static/chunks/1-8s9_t85wwr4.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"1PPZAZamkGfJEx3YHQi3B"}
